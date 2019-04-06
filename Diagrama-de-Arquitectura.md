@@ -1,1 +1,1 @@
-![](https://github.com/edmobe/dodeFast/blob/master/dode.png)
+![](https://github.com/edmobe/dodeFast/blob/master/images/arqui.png)
